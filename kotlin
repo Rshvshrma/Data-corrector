@@ -1,0 +1,22 @@
+sales-data-pipeline/
+│
+├── data/
+│   ├── raw/
+│   │   └── sales_raw.csv
+│   ├── cleaned/
+│   │   └── sales_cleaned.parquet
+│   └── processed/
+│       └── sales_aggregated.parquet
+│
+├── scripts/
+│   ├── ingest_data.py
+│   ├── transform_data.py
+│   ├── sql_queries.sql
+│   └── train_model.py
+│
+├── notebooks/
+│   └── analysis.ipynb
+│
+├── requirements.txt
+├── README.md
+└── .gitignore
